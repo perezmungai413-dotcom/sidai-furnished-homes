@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book your stay</title>
+    <style>
+        body {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .container {
+            max-width: 350px;
+            background: #fff;
+            padding: 20px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+    font-size: 3.5rem;
+    color: #8cff00;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 0.02em;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        label {
+            display:contents;
+            margin-top: 10px;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        .radio-group {
+            margin-top: 5px;
+        }
+        .radio-group input {
+            width: auto;
+        }
+        button {
+            margin-top: 15px;
+            background-color: #8cff00;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #8cff00;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>book your stay</h2>
+
+    <form action="#" method="post">
+
+        <!-- Check-in Date -->
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin" required>
+
+        <!-- Check-out Date -->
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout" required>
+
+        <!-- Adults -->
+        <label for="adults">Number of Adults:</label>
+        <input type="number" id="adults" name="adults" min="1" value="1" required>
+
+        <!-- Children -->
+        <label for="children">Number of Children:</label>
+        <input type="number" id="children" name="children" min="0" value="0">
+
+        <!-- Purpose of Stay -->
+        <label>Purpose of Stay:</label>
+        <div class="radio-group">
+            <input type="radio" id="work" name="purpose" value="work" required>
+            <label for="work">Work</label><br>
+
+            <input type="radio" id="vacation" name="purpose" value="vacation">
+            <label for="vacation">Vacation</label>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit">Book Now</button>
+
+    </form>
+</div>
+
+</body>
+</html>
+
